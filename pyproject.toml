@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nyc-collisions-pipeline"
+version = "0.1.0"
+description = "ETL pipeline and SODA 3 exploratory analysis for NYC Motor Vehicle Collisions"
+requires-python = ">=3.12,<3.14"
+
+dependencies = [
+    "requests>=2.32",
+    "python-dotenv>=1.0",
+    "pandas>=2.2",
+    "pyarrow>=17.0",
+]
+
+[project.optional-dependencies]
+eda = [
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
